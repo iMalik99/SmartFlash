@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Flashcard Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>AI Flashcard Generator</h1>
+    <p>Generate, customize, and study flashcards using AI</p>
+  </header>
+
+  <main>
+
+    <!-- Flashcard Generator Section -->
+    <section class="card">
+      <h2>Generate Flashcards</h2>
+
+      <label>Enter topic or notes</label>
+      <textarea placeholder="Enter text here..."></textarea>
+
+      <label>Or upload a file (PDF, DOCX, PPTX)</label>
+      <input type="file">
+
+      <label>Difficulty</label>
+      <select>
+        <option>Simple</option>
+        <option>Detailed</option>
+      </select>
+
+      <button>Generate Flashcards</button>
+    </section>
+
+    <!-- Flashcard Preview Section -->
+    <section class="card">
+      <h2>Flashcard Preview</h2>
+
+      <div class="flashcard">
+        <p class="question">What is Artificial Intelligence?</p>
+        <p class="answer">Artificial Intelligence is the simulation of human intelligence by machines.</p>
+      </div>
+
+      <div class="actions">
+        <button class="secondary">Edit</button>
+        <button class="secondary">Delete</button>
+      </div>
+    </section>
+
+    <!-- Study Mode Section -->
+    <section class="card">
+      <h2>Study Mode</h2>
+
+      <div class="flashcard study">
+        <p>Click to flip flashcard</p>
+      </div>
+
+      <div class="actions">
+        <button class="known">Known</button>
+        <button class="review">Review</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 AI Flashcard Generator</p>
+  </footer>
+
+</body>
+</html>
